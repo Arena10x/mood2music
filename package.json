@@ -1,0 +1,11 @@
+{
+  "name": "mood2music",
+  "version": "1.0.0",
+  "description": "Mood to Music - Full Stack App (React + Express.js)",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && node index.js",
+    "client": "cd client && npm start",
+    "dev": "npm run server & npm run client"
+  }
+}

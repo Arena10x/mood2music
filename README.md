@@ -1,9 +1,7 @@
 # 🎵 Mood to Music — Emotion Based Playlist Generator
 **Full Stack: React.js + Express.js (Node.js)**
 
-Institute of Engineering and Management, Kolkata
-Mentor: Prof. Bavrabi Ghosh
-Students: Kahini Ghosh (CSE-AI, Roll 05) | Shatarupa Bera (CSE-B, Roll 138)
+Created by Yash Giri
 
 ---
 
